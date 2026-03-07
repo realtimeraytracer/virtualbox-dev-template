@@ -11,6 +11,7 @@ A pre-built VirtualBox VM template configured with:
 - Python 3.12
 - SSH server (key + password auth)
 - Passwordless sudo for the `dev` user
+- VirtualBox Guest Additions (host observability via guestproperty, time sync)
 
 Each project gets its own VM cloned from this template. VMs are isolated from each other and from the Windows host. Development tools (editors, extensions) live on the Windows side and connect to the VM via SSH Remote.
 
@@ -36,7 +37,8 @@ The exported template OVA is stored at `C:\Dev\vm-templates\dev-template.ova` (~
 | Node.js      | 22 LTS                          |
 | PostgreSQL   | 17                              |
 | Python       | 3.12                            |
-| Built        | 2026-02-28                      |
+| Guest Additions | 7.2.6 (matches VirtualBox host)  |
+| Built        | 2026-03-06                      |
 
 ## Cloning a New Project VM
 
